@@ -35,7 +35,7 @@ Students-Database-project/
 │
 ├── javasc.js
 ├── README.md
-├── student.html
+├── index.html
 └── style.css
 ```
 
