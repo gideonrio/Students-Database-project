@@ -1,0 +1,38 @@
+.form1 {
+    margin-top: 70px;
+    text-align: center;
+    
+}
+
+.form1 table {
+    margin: 0 auto;
+    width: 500px;
+    
+}
+.form1 input,
+.form1 select,
+.form1 button {
+    box-sizing: border-box;
+}
+#btn-form1 {
+    background-color: aquamarine;
+}
+
+.form2 {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.form2 table {
+    margin: 0 auto;
+    width: 500px;
+}
+
+.delete-btn {
+    background-color: red;
+    color: aliceblue;
+}
+
+body {
+    background-color: rgb(194, 255, 182);
+}
